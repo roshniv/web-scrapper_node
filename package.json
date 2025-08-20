@@ -1,0 +1,15 @@
+{
+  "name": "web-scrapper-node",
+  "version": "1.0.0",
+  "description": "Web scrapper node using puppeteer",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Roshni Gambhir",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.16.2"
+  }
+}
